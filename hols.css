@@ -1,0 +1,106 @@
+/* Medieval Themed CSS */
+
+/* Importa una fuente gótica */
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+
+/* Estilos globales */
+body {
+    font-family: 'MedievalSharp', cursive;
+    background: #2e1f0f url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+    color: #f0e6d2;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px;
+    background: rgba(60, 40, 20, 0.85);
+    border: 8px solid #a67c00;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #000;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-family: 'MedievalSharp', cursive;
+    color: #d4af37;
+    text-shadow: 1px 1px 3px #000;
+    margin-top: 20px;
+    border-bottom: 2px solid #a67c00;
+    padding-bottom: 5px;
+}
+
+/* Párrafos */
+p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Botones */
+button, .btn {
+    background: linear-gradient(to bottom, #d4af37, #a67c00);
+    color: #1c1208;
+    border: 2px solid #5a3e1b;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'MedievalSharp', cursive;
+    text-shadow: 1px 1px 1px #fff;
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    background: linear-gradient(to bottom, #f5d76e, #b38700);
+    transform: scale(1.05);
+}
+
+/* Enlaces */
+a {
+    color: #f0c75e;
+    text-decoration: none;
+    border-bottom: 1px dashed #d4af37;
+}
+
+a:hover {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+}
+
+/* Listas con íconos medievales */
+ul {
+    list-style-type: '🛡️ ';
+    margin-left: 20px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #3a2612;
+    color: #f3e5ab;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #a67c00;
+}
+
+th {
+    background: #5c3b1e;
+}
+
+/* Footer estilo pergamino */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f1208;
+    color: #c2b280;
+    font-style: italic;
+    border-top: 2px solid #a67c00;
+}
